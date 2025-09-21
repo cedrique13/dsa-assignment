@@ -1,0 +1,53 @@
+{
+  "name": "data-structures-lab",
+  "version": "1.0.0",
+  "description": "Data Structures Implementation Lab - Enterprise Web Development Week 3 Assignment",
+  "main": "src/stack.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "demo": "node examples/demo.js",
+    "lint": "eslint src/ tests/ examples/",
+    "lint:fix": "eslint src/ tests/ examples/ --fix"
+  },
+  "keywords": [
+    "data-structures",
+    "stack",
+    "queue",
+    "linked-list",
+    "javascript",
+    "nodejs",
+    "enterprise-web-development"
+  ],
+  "author": "Cedric Bienvenue",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.56.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-n": "^16.6.2",
+    "eslint-plugin-promise": "^6.1.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*-test.js",
+      "**/__tests__/**/*.js"
+    ],
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/**/*.test.js"
+    ],
+    "coverageDirectory": "coverage",
+    "coverageReporters": [
+      "text",
+      "lcov",
+      "html"
+    ]
+  }
+}
